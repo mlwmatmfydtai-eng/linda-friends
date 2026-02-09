@@ -1,0 +1,131 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Linda Friends</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+      body {
+        font-family: 'Fredoka', sans-serif;
+        background: #F0F9FF;
+      }
+      .glass-card {
+        background: rgba(255, 255, 255, 0.8);
+        backdrop-filter: blur(8px);
+        border: 2px solid white;
+      }
+      
+      @keyframes float {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-8px); }
+      }
+      .animate-float {
+        animation: float 3s ease-in-out infinite;
+      }
+
+      @keyframes select-ripple {
+        0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(59, 130, 246, 0.5); }
+        70% { transform: scale(1.05); box-shadow: 0 0 0 20px rgba(59, 130, 246, 0); }
+        100% { transform: scale(1.05); box-shadow: 0 0 0 0 rgba(59, 130, 246, 0); }
+      }
+      .animate-select-flourish {
+        animation: select-ripple 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+      }
+
+      @keyframes thinking {
+        0%, 100% { transform: scale(1) rotate(0deg); opacity: 1; }
+        50% { transform: scale(1.08) rotate(5deg); opacity: 0.9; }
+      }
+      .animate-thinking {
+        animation: thinking 1.2s ease-in-out infinite;
+      }
+
+      @keyframes jump {
+        0%, 100% { transform: translateY(0) scale(1); }
+        30% { transform: translateY(-35px) scale(1.1); }
+        50% { transform: translateY(0) scale(1.2, 0.8); }
+        70% { transform: translateY(-12px) scale(1.05); }
+      }
+      .animate-jump {
+        animation: jump 0.7s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      }
+
+      @keyframes shake {
+        0%, 100% { transform: translateX(0); }
+        25% { transform: translateX(-6px) rotate(-3deg); }
+        75% { transform: translateX(6px) rotate(3deg); }
+      }
+      .animate-shake {
+        animation: shake 0.15s ease-in-out infinite;
+      }
+
+      @keyframes peek {
+        0%, 100% { transform: rotate(0deg) translateX(0); }
+        50% { transform: rotate(10deg) translateX(5px); }
+      }
+      .animate-peek {
+        animation: peek 0.8s ease-in-out infinite;
+      }
+
+      @keyframes wobble {
+        0%, 100% { transform: scale(1); }
+        25% { transform: scale(1.1, 0.9); }
+        50% { transform: scale(0.9, 1.1) translateY(-5px); }
+        75% { transform: scale(1.05, 0.95); }
+      }
+      .animate-wobble {
+        animation: wobble 2s ease-in-out infinite;
+      }
+
+      @keyframes pop {
+        0% { transform: scale(0.5); opacity: 0; }
+        70% { transform: scale(1.2); opacity: 1; }
+        100% { transform: scale(1); opacity: 1; }
+      }
+      .animate-pop {
+        animation: pop 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      }
+
+      @keyframes star-fall {
+        0% { transform: translateY(-10vh) translateX(0) rotate(0deg) scale(0); opacity: 0; }
+        10% { opacity: 1; transform: translateY(10vh) translateX(10px) rotate(90deg) scale(1.2); }
+        100% { transform: translateY(110vh) translateX(-20px) rotate(360deg) scale(0.5); opacity: 0; }
+      }
+      .animate-star-fall {
+        animation: star-fall 3s linear forwards;
+      }
+
+      @keyframes undo-timer {
+        from { stroke-dashoffset: 0; }
+        to { stroke-dashoffset: 50.26; }
+      }
+
+      .no-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      .no-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4",
+    "@google/genai": "https://esm.sh/@google/genai@^1.40.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>

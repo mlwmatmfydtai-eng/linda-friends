@@ -1,0 +1,8 @@
+{
+  "name": "SuperStudy AI Friend",
+  "description": "An interactive AI companion for kids that verifies study tasks through photos and rewards progress in a gamified environment.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
